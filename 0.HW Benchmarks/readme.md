@@ -5,3 +5,6 @@
 
 *1230v2 test yet*  
 *2026.12.10*
+
+- silverbenchmark
+- geekbenchmark 7
