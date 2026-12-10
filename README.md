@@ -35,6 +35,6 @@ These are the personal test categories and results currently documented or plann
 * **Web Browsers:** Chrome, Firefox
 * **System Benchmarks:** Geekbench 7, SilverBench
 * **Browser Benchmarks:** Speedometer 3.1, JetStream 3, MotionMark 1.3.2, Kraken 1.1, Octane 2.0, SunSpider 1.0.2, WebXPRT 5, Basemark Web 3.0, Ares-6 1.0.2, and Combined Stress Tests
-* **Browser VSYNC Benchmarks:** Browser VSYNC Benchmarks & In-Browser Application Tests
+* **Browser VSYNC Benchmarks:** Browser VSYNC Benchmarks (using vsynctester.com) & In-Browser Application Tests
 
 *Note: All benchmark plans and test suites listed above are subject to change.*
