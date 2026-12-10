@@ -3,6 +3,9 @@ Yet, just as there are many ways to prepare and refine food to bring out its tas
 This is why I stepped beyond hardware benchmarks to experience browser benchmarks and write down these records.
 While mistakes may exist due to a lack of theoretical depth, I state clearly that there is zero artificial manipulation in any of these results.
 
+All documentation and results in this repository are written and updated only after the corresponding unedited recordings have been uploaded to the YouTube channel @DayBlossomSR. https://www.youtube.com/channel/UCyTq8dn2if1MZ7Ef70OyiUg/
+
+
 ### Current Test Systems (2 PCs)
 * **Main PC:** Ryzen 7 5700X, DDR4 16GB, MSI X470, RTX 3070
 * **Second PC:** Xeon E3-1230v2, DDR3 16GB, ASRock Z77, RX 580
@@ -26,3 +29,12 @@ Detailed hardware specifications for each test are also documented in the linked
 * Once again, I am documenting these results because my OS optimizations—with no overclocking applied, as noted in the system specifications above—yielded better scores than the general averages commonly found online.
 
 
+### Current & Planned Benchmark Suites
+These are the personal test categories and results currently documented or planned for future archiving (using the latest version of each benchmark as of December 10, 2026).
+
+* **Web Browsers:** Chrome, Firefox
+* **System Benchmarks:** Geekbench 7, SilverBench
+* **Browser Benchmarks:** Speedometer 3.1, JetStream 3, MotionMark 1.3.2, Kraken 1.1, Octane 2.0, SunSpider 1.0.2, WebXPRT 5, Basemark Web 3.0, Ares-6 1.0.2, and Combined Stress Tests
+* **Browser VSYNC Benchmarks:** Browser VSYNC Benchmarks & In-Browser Application Tests
+
+*Note: All benchmark plans and test suites listed above are subject to change.*
