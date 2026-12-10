@@ -1,1 +1,2 @@
 - **Main PC:** Ryzen 7 5700X, DDR4 16GB, MSI X470, RTX 3070
+- OS optimized , windows optimized(tweaked)
